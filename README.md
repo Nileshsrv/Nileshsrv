@@ -233,7 +233,7 @@ Further paper details will be shared as they become publicly available.
 ## 💼 Experience
 
 **Embedded Systems Engineering Intern — Solkrit / SolderLab**  
-*2026 – Present · Noida, India*
+*2026 – Present · Vellore, India*
 
 - Board bring-up, circuit integration and product-level validation across hardware and IoT product releases.
 - Developed dynamic GPS polling and geofencing firmware that reduced battery draw by **more than 40%** by avoiding unnecessary GNSS acquisition.
